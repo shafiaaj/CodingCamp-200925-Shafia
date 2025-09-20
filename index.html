@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Simple To‑Do List - Liburan ke Bali</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<main class="app" role="application" aria-label="To Do List Liburan ke Bali">
+<h1>To‑Do List: Liburan ke Bali</h1>
+<p class="small">Tambahkan kegiatan atau tempat yang ingin kamu kunjungi. (Contoh: Kuta Beach, Ubud Monkey Forest, menyewa motor)</p>
+
+
+<div class="input-row">
+<input id="taskInput" type="text" placeholder="Tambah aktivitas / tempat..." />
+<button class="add" id="addBtn">Tambah</button>
+</div>
+
+
+<ul class="tasks" id="taskList"></ul>
+
+
+<div class="meta">
+<span id="remaining">0 kegiatan tersisa</span>
+<div>
+<button id="saveBtn" class="btn edit">Simpan (local)</button>
+<a id="clearAll" class="clear" href="#">Hapus semua</a>
+</div>
+</div>
+</main>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
